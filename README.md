@@ -1,1 +1,1 @@
-# EDA-Project-Code---NYC Loans Analysis
+# EDA-Project-Code---NYC Mortgage Denials Analysis
